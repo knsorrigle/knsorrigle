@@ -25,10 +25,7 @@
 <br>
 
 <img src="assets/sec-04.svg" width="100%" alt="§04 Telemetry">
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=knsorrigle&show_icons=true&include_all_commits=true&count_private=true&custom_title=Telemetry&bg_color=000000&title_color=ffffff&text_color=9a9a9a&icon_color=ffffff&ring_color=ffffff&border_color=262626&border_radius=12" height="180" alt="GitHub stats">
-  <img src="https://streak-stats.demolab.com?user=knsorrigle&background=000000&border=262626&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=9a9a9a&sideLabels=9a9a9a&dates=5c5c5c&border_radius=12" height="180" alt="Contribution streak">
-</p>
+<a href="https://github.com/knsorrigle?tab=repositories"><img src="https://raw.githubusercontent.com/knsorrigle/knsorrigle/output/telemetry.svg" width="100%" alt="Telemetry: commits, contributions, pull requests, streaks, last 53 weeks of activity and language composition"></a>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knsorrigle/knsorrigle/output/orbit-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knsorrigle/knsorrigle/output/orbit-light.svg">

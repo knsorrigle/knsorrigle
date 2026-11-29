@@ -1,10 +1,13 @@
 name: orbit-trail
 
-# Rebuilds the monochrome "snake eats your contribution graph" SVGs
+# Rebuilds the live plates (telemetry + the snake eating the contribution graph)
 # and publishes them to the `output` branch, which the README reads from.
+#
+# Telemetry counts private repos only when the GH_STATS_TOKEN secret is set
+# (classic token, scopes: repo + read:user). Without it, it falls back to public data.
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -13,10 +16,18 @@ permissions:
   contents: write
 
 jobs:
-  generate:
+  plates:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
+      - name: Telemetry plate
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 scripts/telemetry.py "${{ github.repository_owner }}" dist/telemetry.svg
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
